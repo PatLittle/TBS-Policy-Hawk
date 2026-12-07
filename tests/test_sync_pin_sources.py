@@ -11,6 +11,21 @@ from unittest import mock
 from scripts import sync_pin_sources as sync
 
 
+class PinSourceParserTests(unittest.TestCase):
+    def test_project_management_index_extracts_numbered_notice(self):
+        source = next(source for source in sync.SOURCE_DEFINITIONS if source.short_name == "PMPN")
+        detail_url = source.url.removesuffix(".html") + "/reporting-threshold.html"
+        listing = f"""
+            <main><ul>
+                <li><a href="/en/treasury-board-secretariat.html">Treasury Board Secretariat</a></li>
+                <li><a href="{detail_url}">Reporting Threshold (2026-1)</a></li>
+            </ul></main>
+        """
+        notice, = sync.parse_source(source, listing)["notices"]
+        self.assertEqual(notice["notice_code"], "2026-1")
+        self.assertEqual(notice["url"], detail_url)
+
+
 class PinSyncTests(unittest.TestCase):
     def setUp(self):
         self.tempdir = tempfile.TemporaryDirectory()

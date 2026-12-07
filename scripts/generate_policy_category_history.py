@@ -77,6 +77,7 @@ PIN_FAMILIES = (
     ("Human Resources Information Notices", "HRIN"),
     ("Security Policy Implementation Notice", "SPIN"),
     ("Real Property Policy Notices", "RPPN"),
+    ("Project Management Policy Notices", "PMPN"),
 )
 
 
@@ -119,6 +120,8 @@ def pin_counts(snapshot: date, current: bool) -> tuple[dict[str, int], str]:
         )
         match = re.search(pattern, source, re.DOTALL | re.MULTILINE)
         if not match:
+            if acronym == "PMPN" and not current:
+                continue
             raise ValueError(f"Missing notice count for {name} in {source_ref}")
         counts[name] = int(match.group(1))
     return counts, source_ref
@@ -362,6 +365,7 @@ def section(payload: dict, image_path: str, notices: dict[str, int], notice_sour
     notice_breakdown = "\n".join(
         f"- {name} ({acronym}): **{notices[name]}**"
         for name, acronym in PIN_FAMILIES
+        if name in notices
     )
     notice_total = sum(notices.values())
 

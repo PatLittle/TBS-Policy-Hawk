@@ -112,23 +112,23 @@
     {
       "quarter": "2026-27Q3",
       "snapshot_date": "2026-12-07",
-      "commit": "b330b8c63fba16c60660306da63fd3d2ead4062e",
-      "total": 189,
+      "commit": "57f7c2cb25251e28f8f66f4850399b78c1de559a",
+      "total": 188,
       "categories": {
         "Guidelines": 58,
         "Directive": 47,
         "Standard": 37,
-        "Policy": 28,
+        "Policy": 27,
         "Guide": 15,
         "Policy framework": 4
       },
       "alignment": {
-        "mandatory": 112,
+        "mandatory": 111,
         "voluntary": 73,
         "architectural": 4
       },
       "audience": {
-        "ministers_deputy_heads": 32,
+        "ministers_deputy_heads": 31,
         "managers_functional_specialists": 157
       }
     }

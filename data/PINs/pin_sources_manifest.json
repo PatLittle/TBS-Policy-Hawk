@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-07T21:35:31Z",
+  "generated_at_utc": "2026-12-07T21:57:56Z",
   "pending_removals": {},
   "sources": [
     {
@@ -6246,6 +6246,29 @@
           "fetch_error": "",
           "filename": "Amendments_to_the_Directive_on_the_Management_of_Real_Property_Collection_of_Public_Purpose_Interests.md",
           "path": "data/PINs/RPPN/Amendments_to_the_Directive_on_the_Management_of_Real_Property_Collection_of_Public_Purpose_Interests.md"
+        }
+      ]
+    },
+    {
+      "key": "project_management_policy_notices",
+      "title": "Project Management Policy Notices",
+      "short_name": "PMPN",
+      "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices.html",
+      "folder": "PMPN",
+      "source_modified": "2026-11-30",
+      "notice_count": 1,
+      "notices": [
+        {
+          "title": "Amendments to the Directive on the Management of Projects and Programmes - Reporting Threshold (2026-1)",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices/amendments-directive-management-projects-programmes-reporting-threshold.html",
+          "listing_date": "",
+          "table_date": "2026-11-30",
+          "notice_code": "2026-1",
+          "group": "",
+          "detail_modified": "2026-11-30",
+          "fetch_error": "",
+          "filename": "Amendments_to_the_Directive_on_the_Management_of_Projects_and_Programmes_-_Reporting_Threshold_2026-1.md",
+          "path": "data/PINs/PMPN/Amendments_to_the_Directive_on_the_Management_of_Projects_and_Programmes_-_Reporting_Threshold_2026-1.md"
         }
       ]
     }

@@ -119,13 +119,14 @@ class ModificationsTableParsingTests(unittest.TestCase):
 class HierarchyActivityTests(unittest.TestCase):
     def test_hierarchy_addition_can_be_read_as_policy_activity(self):
         detected = date(2026, 12, 7)
-        doc_id = "32840"
+        doc_id = "32841"
         record = {
             "ID": doc_id,
-            "Name": "Project Management Policy Notices",
-            "URL": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32840",
+            "Name": "Example policy instrument",
+            "URL": f"https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id={doc_id}",
             "category": "Policy",
         }
+        pin_index = {**record, "ID": "32840", "Name": "Project Management Policy Notices"}
 
         with TemporaryDirectory() as tmp:
             items = Path(tmp) / "items.csv"
@@ -137,7 +138,7 @@ class HierarchyActivityTests(unittest.TestCase):
                 today_iso=Mock(return_value=detected.isoformat()),
                 fetch_entries_with_fallback=Mock(return_value=([], "primary")),
                 capture_hierarchy_changes=Mock(
-                    return_value=([], {"added": [record], "removed": []}, True)
+                    return_value=([], {"added": [record, pin_index], "removed": []}, True)
                 ),
                 capture_glossary_changes=Mock(
                     return_value=([], {}, {"changes_by_source": {}}, False)

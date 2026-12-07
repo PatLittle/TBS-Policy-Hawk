@@ -147,6 +147,7 @@ LEGACY_TOPIC_OVERRIDES = {
 EXCLUDED_DOCUMENT_IDS = {
     "13616",  # Foundation Framework for Treasury Board Policies: cross-cutting
     "32831",  # transient Build Canada Exchange page; canonical instrument is 12553
+    "32840",  # Project Management Policy Notices index
 }
 
 

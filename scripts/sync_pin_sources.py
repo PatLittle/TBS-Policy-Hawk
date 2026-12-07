@@ -91,7 +91,15 @@ SOURCE_DEFINITIONS = [
         short_name="RPPN",
         url="https://www.canada.ca/en/treasury-board-secretariat/services/federal-real-property-management/real-property-policy-notices.html",
         folder="RPPN",
-        parser_name="parse_real_property_policy_notices",
+        parser_name="parse_numbered_notice_index",
+    ),
+    SourceDefinition(
+        key="project_management_policy_notices",
+        title="Project Management Policy Notices",
+        short_name="PMPN",
+        url="https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices.html",
+        folder="PMPN",
+        parser_name="parse_numbered_notice_index",
     ),
 ]
 
@@ -451,14 +459,15 @@ def parse_spin(soup: BeautifulSoup, source_url: str) -> list[dict]:
     return notices
 
 
-def parse_real_property_policy_notices(soup: BeautifulSoup, source_url: str) -> list[dict]:
+def parse_numbered_notice_index(soup: BeautifulSoup, source_url: str) -> list[dict]:
+    notice_path = urlsplit(source_url).path.removesuffix(".html") + "/"
     notices = []
     for item in soup.select("main ul li"):
         link = item.find("a", href=True)
         if not link:
             continue
         href = link["href"]
-        if "/real-property-policy-notices/" not in href:
+        if not urlsplit(absolute_url(href, source_url)).path.startswith(notice_path):
             continue
         full_text = clean_text(item.get_text(" ", strip=True))
         notices.append(
@@ -480,7 +489,7 @@ SOURCE_PARSERS: dict[str, Callable[[BeautifulSoup, str], list[dict]]] = {
     "parse_atip_notices": parse_atip_notices,
     "parse_hr_information_notices": parse_hr_information_notices,
     "parse_spin": parse_spin,
-    "parse_real_property_policy_notices": parse_real_property_policy_notices,
+    "parse_numbered_notice_index": parse_numbered_notice_index,
 }
 
 

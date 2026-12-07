@@ -71,6 +71,7 @@ GLOSSARY_CSV_PATH = os.path.join(DATA_DIR, "policy_glossary.csv")
 GLOSSARY_MD_PATH = os.path.join(DATA_DIR, "policy_glossary.md")
 GLOSSARY_CHANGES_JSON_PATH = os.path.join(DATA_DIR, "glossary_changes.json")
 CSV_HEADERS = ["guid", "title", "link", "pubDate", "category", "filename", "updated_date"]
+PIN_INDEX_DOCUMENT_IDS = {"32840"}  # Project Management Policy Notices
 NEW_ITEMS_CSV_HEADERS = CSV_HEADERS + [
     "change_type",
     "change_summary",
@@ -429,6 +430,9 @@ def main():
     new_items = []
     policy_issue_document_ids = set()
     for entry in entries:
+        doc_id_match = re.match(r"(\d+)", entry['guid'] or "")
+        if doc_id_match and doc_id_match.group(1) in PIN_INDEX_DOCUMENT_IDS:
+            continue
         if entry['guid'] not in existing_guids:
             print(f"New item found: {entry['title']} ({entry['guid']})")
             category = entry['category']
@@ -439,7 +443,6 @@ def main():
                     change_type="policy_update",
                     change_summary="Detected from the TBS policy update feed.",
                 ))
-                doc_id_match = re.match(r"(\d+)", entry['guid'])
                 if doc_id_match:
                     policy_issue_document_ids.add(doc_id_match.group(1))
 
@@ -448,6 +451,8 @@ def main():
 
     for record in hierarchy_changes["added"]:
         doc_id = record["ID"]
+        if doc_id in PIN_INDEX_DOCUMENT_IDS:
+            continue
         print(f"Hierarchy addition found: {record['Name']} ({doc_id})")
         filename = download_policy_xml(record["URL"], record.get("category", "Uncategorized"), record["Name"], hierarchy_date)
         guid = f"{doc_id}_{hierarchy_date}"
@@ -467,6 +472,8 @@ def main():
 
     for record in hierarchy_changes["removed"]:
         doc_id = record["ID"]
+        if doc_id in PIN_INDEX_DOCUMENT_IDS:
+            continue
         print(f"Hierarchy removal found: {record['Name']} ({doc_id})")
         new_items.append(new_item_row(
             f"hierarchy_removed_{doc_id}_{hierarchy_date}",

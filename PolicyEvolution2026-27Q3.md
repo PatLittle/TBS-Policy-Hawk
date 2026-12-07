@@ -26,11 +26,11 @@ This quarter-level view tracks the **currency and change profile of the policy s
 
 > **Scope note:** The Policy Suite currency profile includes only true policy instruments in the listed policy hierarchy. It excludes PINs, glossary changes, and anything outside that hierarchy.
 
-The profile contains **189 current policy instruments** across the ten reporting topics. **Financial management** is the largest area with 59 instruments (31.2% of the suite), followed by **People management** with 41 (21.7%) and **Service and digital** with 25 (13.2%). Together, those three areas account for **66.1%** of current instruments. At the other end of the distribution, **Communications & Federal Identity** contains 4 instruments (2.1%).
+The profile contains **188 current policy instruments** across the ten reporting topics. **Financial management** is the largest area with 59 instruments (31.4% of the suite), followed by **People management** with 41 (21.8%) and **Service and digital** with 25 (13.3%). Together, those three areas account for **66.5%** of current instruments. At the other end of the distribution, **Communications & Federal Identity** contains 4 instruments (2.1%).
 
-The age profile differs sharply across topics. **People management** has the oldest current-version population, averaging **14.2 years**; 68.3% of its instruments are at least five years since their current version, including 48.8% at 10+ years. **Government security** also has a comparatively older profile at **8.5 years** on average, with 75.0% at five years or more. By contrast, **Communications & Federal Identity** averages just **0.8 years**, with 100.0% of instruments revised within the last three years; **Investment Management** is also relatively recent at **2.5 years** on average. These are differences in recency of the current versions, not assessments of policy quality or effectiveness.
+The age profile differs sharply across topics. **People management** has the oldest current-version population, averaging **14.2 years**; 68.3% of its instruments are at least five years since their current version, including 48.8% at 10+ years. **Government security** also has a comparatively older profile at **8.5 years** on average, with 75.0% at five years or more. By contrast, **Communications & Federal Identity** averages just **0.8 years**, with 100.0% of instruments revised within the last three years; **Investment Management** is also relatively recent at **2.7 years** on average. These are differences in recency of the current versions, not assessments of policy quality or effectiveness.
 
-So far in 2026-27Q3, the profile records **2 distinct instrument changes**. The changes are concentrated in **Investment Management** 2 (100.0%). **Investment Management** accounts for **100.0% of all recorded changes** while containing only 10.6% of current instruments (1 added and 1 modified), indicating substantially higher change activity than its share of the suite would suggest. **Financial management**, despite representing 31.2% of the suite, recorded no distinct instrument changes in this period.
+In 2026-27Q3, the profile records one instrument modified in **Investment Management**.
 <!-- policy-hawk:currency-profile-synopsis:end -->
 
 - **Muted upper rows** show the start-of-quarter baseline (2026-10-01).
@@ -49,19 +49,19 @@ This view counts each **unique active policy instrument in force once**, using d
 
 ![Policy suite instrument composition](screenshots/tbs_policy_hawk_category_history_2026-27Q3.svg)
 
-As of **2026-12-07**, the suite contains **189 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 28**, **Guide 15**, **Policy framework 4**.
+As of **2026-12-07**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
 
 ### Instrument purpose, alignment and audience
 
-Of the **189** instruments, **112 (59.3%) are mandatory** Policies, Directives or Standards; **73 (38.6%) are voluntary** Guidelines or Guides; and **4 (2.1%) are architectural Policy Frameworks**. By usual audience, **32 (16.9%)** are primarily executive/accountability-facing for Ministers and Deputy Heads, while **157 (83.1%)** are primarily implementation-facing for managers and functional specialists.
+Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives or Standards; **73 (38.8%) are voluntary** Guidelines or Guides; and **4 (2.1%) are architectural Policy Frameworks**. By usual audience, **31 (16.5%)** are primarily executive/accountability-facing for Ministers and Deputy Heads, while **157 (83.5%)** are primarily implementation-facing for managers and functional specialists.
 
-**Structural shift since 2026-27Q2:** mandatory +1, voluntary 0, architectural 0; Ministers/Deputy Heads +1, managers/functional specialists 0. The net expansion is concentrated in executive/accountability-facing instruments.
+**Structural shift since 2026-27Q2:** none so far. The mandatory/voluntary balance and usual-audience mix are unchanged from the prior quarter-end snapshot.
 
 > **Interpretation:** Policy Frameworks provide the strategic architecture and explain **why** Treasury Board sets policy in an area; Policies define **what** is expected and are mandatory; Directives and Standards provide mandatory **how** / operational requirements; Guidelines, Guides and Tools provide voluntary implementation guidance. Audience classifications describe the **usual primary audience**, not an exclusive readership.
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **515 notices** in its PIN source collections as of **2026-12-07** ([current PIN_sources.md](PIN_sources.md)):
+Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **516 notices** in its PIN source collections as of **2026-12-07** ([current PIN_sources.md](PIN_sources.md)):
 
 - Policy on Service and Digital Announcements (PSDA): **18**
 - Contracting policy notices (CPN): **48**
@@ -69,6 +69,7 @@ Although these are not official instruments in the Policy Suite, Policy Hawk als
 - Human Resources Information Notices (HRIN): **412**
 - Security Policy Implementation Notice (SPIN): **6**
 - Real Property Policy Notices (RPPN): **6**
+- Project Management Policy Notices (PMPN): **1**
 
 <!-- policy-hawk:category-history:end -->
 

@@ -5,7 +5,7 @@
   "baseline_date": "2026-10-01",
   "current_date": "2026-12-07",
   "baseline_commit": "41a31f556b5d89ea0486678d5b2cda59467c2788",
-  "current_commit": "788b1f938ac9b44e482a4f1bf45f757e572cb682",
+  "current_commit": "f33c8617d9e1bdf7904f80c5bc91bd2ee3871bf2",
   "population_basis": "canonical 10-topic instrument universe; version state rolled back from data/items.csv",
   "max_age_years": 15,
   "width": 1500,
@@ -326,7 +326,7 @@
     {
       "name": "Investment Management",
       "changes": {
-        "added": 1,
+        "added": 0,
         "modified": 1,
         "deleted": 0
       },
@@ -342,10 +342,10 @@
         ]
       },
       "current": {
-        "count": 20,
-        "avg_age": 2.541,
+        "count": 19,
+        "avg_age": 2.675,
         "bins": [
-          7,
+          6,
           5,
           7,
           0,

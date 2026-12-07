@@ -600,3 +600,18 @@ Generated from the live source pages listed below.
 |2026-10-05|2026-3|Amendments to the Directive on the Management of Real Property – Collection of Public Purpose Interests|https://www.canada.ca/en/treasury-board-secretariat/services/federal-real-property-management/real-property-policy-notices/2026-3.html|
 
 </details>
+
+## [Project Management Policy Notices (PMPN)](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices.html)
+
+> Date modified: 2026-11-30
+
+> Notices: 1
+
+<details>
+<summary>Notice table</summary>
+
+| Date | Notice | Title | URL |
+|---|---|---|---|
+|2026-11-30|2026-1|Amendments to the Directive on the Management of Projects and Programmes - Reporting Threshold (2026-1)|https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices/amendments-directive-management-projects-programmes-reporting-threshold.html|
+
+</details>
