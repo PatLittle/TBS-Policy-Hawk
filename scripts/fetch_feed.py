@@ -455,7 +455,7 @@ def main():
             guid,
             record["Name"],
             record["URL"],
-            hierarchy_date,
+            format_iso_date_for_pub_date(hierarchy_date),
             record.get("category", "Uncategorized"),
             filename or "",
             change_type="hierarchy_added",

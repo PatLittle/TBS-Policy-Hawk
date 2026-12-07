@@ -1,8 +1,11 @@
 import unittest
+from datetime import date
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
-from scripts import fetch_feed
+from scripts import build_policy_currency_quarter, fetch_feed, generate_policy_heatmap
 
 
 class FakeEntry(dict):
@@ -111,6 +114,45 @@ class ModificationsTableParsingTests(unittest.TestCase):
         self.assertEqual(fetch_feed.normalize_category('Politique'), 'Policy')
         self.assertEqual(fetch_feed.normalize_category('Directive'), 'Directive')
         self.assertEqual(fetch_feed.normalize_category('Cadre stratégique'), 'Framework')
+
+
+class HierarchyActivityTests(unittest.TestCase):
+    def test_hierarchy_addition_can_be_read_as_policy_activity(self):
+        detected = date(2026, 12, 7)
+        doc_id = "32840"
+        record = {
+            "ID": doc_id,
+            "Name": "Project Management Policy Notices",
+            "URL": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32840",
+            "category": "Policy",
+        }
+
+        with TemporaryDirectory() as tmp:
+            items = Path(tmp) / "items.csv"
+            with patch.multiple(
+                fetch_feed,
+                DATA_DIR=tmp,
+                ITEMS_CSV_PATH=items,
+                NEW_ITEMS_CSV_PATH=Path(tmp) / "new_items.csv",
+                today_iso=Mock(return_value=detected.isoformat()),
+                fetch_entries_with_fallback=Mock(return_value=([], "primary")),
+                capture_hierarchy_changes=Mock(
+                    return_value=([], {"added": [record], "removed": []}, True)
+                ),
+                capture_glossary_changes=Mock(
+                    return_value=([], {}, {"changes_by_source": {}}, False)
+                ),
+                download_policy_xml=Mock(return_value="policy.xml"),
+            ):
+                fetch_feed.main()
+            csv_text = items.read_text(encoding="utf-8")
+
+        counts = generate_policy_heatmap.collect_counts(
+            csv_text, detected, detected, "pubDate"
+        )
+        self.assertEqual(counts, {detected: 1})
+        versions = build_policy_currency_quarter.latest_item_versions(csv_text, detected)
+        self.assertEqual(versions[doc_id]["version_date"], detected)
 
 
 if __name__ == '__main__':
