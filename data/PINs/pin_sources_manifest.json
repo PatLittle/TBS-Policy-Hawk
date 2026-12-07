@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-11-25T06:07:13Z",
+  "generated_at_utc": "2026-12-07T21:35:31Z",
   "pending_removals": {},
   "sources": [
     {
@@ -236,8 +236,8 @@
       "short_name": "CPN",
       "url": "https://www.canada.ca/en/treasury-board-secretariat/services/policy-notice.html",
       "folder": "CPN",
-      "source_modified": "2026-07-31",
-      "notice_count": 47,
+      "source_modified": "2026-12-01",
+      "notice_count": 48,
       "notices": [
         {
           "title": "Small Business Procurement Program and Improving Opportunities for Small Businesses",
@@ -802,6 +802,18 @@
           "fetch_error": "",
           "filename": "ADDENDUM_Amendments_and_Additions_to_the_Implementation_of_Contracting_Obligations_under_Comprehensive_Land_Claims_Agreements_National_Park_Agreements_and_DND_Co-operation_Agreements.md",
           "path": "data/PINs/CPN/ADDENDUM_Amendments_and_Additions_to_the_Implementation_of_Contracting_Obligations_under_Comprehensive_Land_Claims_Agreements_National_Park_Agreements_and_DND_Co-operation_Agreements.md"
+        },
+        {
+          "title": "Entry into Force of the Canada–Indonesia Comprehensive Economic Partnership Agreement",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/policy-notice/2026-5.html",
+          "listing_date": "",
+          "table_date": "2026-12-01",
+          "notice_code": "2026-5",
+          "group": "",
+          "detail_modified": "2026-12-01",
+          "fetch_error": "",
+          "filename": "Entry_into_Force_of_the_Canada_Indonesia_Comprehensive_Economic_Partnership_Agreement.md",
+          "path": "data/PINs/CPN/Entry_into_Force_of_the_Canada_Indonesia_Comprehensive_Economic_Partnership_Agreement.md"
         }
       ]
     },

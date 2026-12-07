@@ -1,7 +1,7 @@
 {
   "title": "Policy suite instrument composition",
   "quarter": "2026-27Q3",
-  "snapshot_date": "2026-11-25",
+  "snapshot_date": "2026-12-07",
   "population_basis": "canonical policy-instrument universe; unique document ID; active snapshot reconstructed from Policy Hawk history",
   "classification_basis": {
     "mandatory": [
@@ -111,24 +111,24 @@
     },
     {
       "quarter": "2026-27Q3",
-      "snapshot_date": "2026-11-25",
-      "commit": "7eb5ef40eb7b1eb206c58f48709ae316b9ec34fd",
-      "total": 188,
+      "snapshot_date": "2026-12-07",
+      "commit": "b330b8c63fba16c60660306da63fd3d2ead4062e",
+      "total": 189,
       "categories": {
         "Guidelines": 58,
         "Directive": 47,
         "Standard": 37,
-        "Policy": 27,
+        "Policy": 28,
         "Guide": 15,
         "Policy framework": 4
       },
       "alignment": {
-        "mandatory": 111,
+        "mandatory": 112,
         "voluntary": 73,
         "architectural": 4
       },
       "audience": {
-        "ministers_deputy_heads": 31,
+        "ministers_deputy_heads": 32,
         "managers_functional_specialists": 157
       }
     }
