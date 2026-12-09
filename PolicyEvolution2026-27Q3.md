@@ -34,7 +34,7 @@ In 2026-27Q3, the profile records one instrument modified in **Investment Manage
 <!-- policy-hawk:currency-profile-synopsis:end -->
 
 - **Muted upper rows** show the start-of-quarter baseline (2026-10-01).
-- **Saturated lower rows** show the current snapshot (2026-12-07).
+- **Saturated lower rows** show the current snapshot (2026-12-08).
 - Quarter-to-date changes are shown as **added** (green), **modified** (yellow), and **deleted** (red) instruments.
 - The lollipop chart compares average current-version age at the baseline and current snapshot.
 - The distribution strips group current-version ages into `<12 months`, `1–3 years`, `3–5 years`, `5–10 years`, and `10+ years`.
@@ -49,7 +49,7 @@ This view counts each **unique active policy instrument in force once**, using d
 
 ![Policy suite instrument composition](screenshots/tbs_policy_hawk_category_history_2026-27Q3.svg)
 
-As of **2026-12-08**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
+As of **2026-12-09**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
 
 ### Instrument purpose, alignment and audience
 
@@ -61,7 +61,7 @@ Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives o
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **516 notices** in its PIN source collections as of **2026-12-08** ([current PIN_sources.md](PIN_sources.md)):
+Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **516 notices** in its PIN source collections as of **2026-12-09** ([current PIN_sources.md](PIN_sources.md)):
 
 - Policy on Service and Digital Announcements (PSDA): **18**
 - Contracting policy notices (CPN): **48**
