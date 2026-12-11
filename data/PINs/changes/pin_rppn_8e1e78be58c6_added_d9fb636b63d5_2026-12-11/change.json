@@ -1,0 +1,16 @@
+{
+  "guid": "pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11",
+  "change_type": "pin",
+  "pin_change": "added",
+  "detected_date": "2026-12-11",
+  "family": "RPPN",
+  "source_key": "real_property_policy_notices",
+  "source_title": "Real Property Policy Notices",
+  "notice_identifier": "2026-4",
+  "title": "Next Phase of the Fixed Asset Review Implementation",
+  "url": "https://www.canada.ca/en/treasury-board-secretariat/services/federal-real-property-management/real-property-policy-notices/2026-4.html",
+  "stable_path": "data/PINs/RPPN/Next_Phase_of_the_Fixed_Asset_Review_Implementation.md",
+  "previous_path": "data/PINs/changes/pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11/previous.md",
+  "current_path": "data/PINs/changes/pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11/current.md",
+  "metadata_path": "data/PINs/changes/pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11/change.json"
+}
