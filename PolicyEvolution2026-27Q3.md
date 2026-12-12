@@ -34,7 +34,7 @@ In 2026-27Q3, the profile records one instrument modified in **Investment Manage
 <!-- policy-hawk:currency-profile-synopsis:end -->
 
 - **Muted upper rows** show the start-of-quarter baseline (2026-10-01).
-- **Saturated lower rows** show the current snapshot (2026-12-09).
+- **Saturated lower rows** show the current snapshot (2026-12-11).
 - Quarter-to-date changes are shown as **added** (green), **modified** (yellow), and **deleted** (red) instruments.
 - The lollipop chart compares average current-version age at the baseline and current snapshot.
 - The distribution strips group current-version ages into `<12 months`, `1–3 years`, `3–5 years`, `5–10 years`, and `10+ years`.
@@ -49,7 +49,7 @@ This view counts each **unique active policy instrument in force once**, using d
 
 ![Policy suite instrument composition](screenshots/tbs_policy_hawk_category_history_2026-27Q3.svg)
 
-As of **2026-12-12**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
+As of **2026-12-11**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
 
 ### Instrument purpose, alignment and audience
 
@@ -61,7 +61,7 @@ Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives o
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **517 notices** in its PIN source collections as of **2026-12-12** ([current PIN_sources.md](PIN_sources.md)):
+Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **517 notices** in its PIN source collections as of **2026-12-11** ([current PIN_sources.md](PIN_sources.md)):
 
 - Policy on Service and Digital Announcements (PSDA): **18**
 - Contracting policy notices (CPN): **48**
@@ -376,5 +376,52 @@ The Office of the Comptroller General began publishing **Project Management Poli
 Departmental project management teams can use the new threshold and annual cycle to identify which projects are in scope for detailed reporting under subsection 4.1.6. The authority for those requirements is the amended directive. [PMPN 2026-1](https://www.canada.ca/en/treasury-board-secretariat/services/information-technology-project-management/project-management/project-management-policy-notices/amendments-directive-management-projects-programmes-reporting-threshold.html)
 
 <!-- policy-hawk:issue-547:end -->
+
+---
+
+<!-- policy-hawk:issue-549:start -->
+## 2026-12-11 — Next Phase of the Fixed Asset Review Implementation
+
+**Issue:** [#549](https://github.com/PatLittle/TBS-Policy-Hawk/issues/549)<br>
+**Category:** PIN (RPPN)<br>
+**Notice identifier:** 2026-4<br>
+**GUID:** `pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11`<br>
+**Change type:** pin_added
+
+### Policy change analysis
+
+#### Evidence and dates
+
+- **Notice:** [RPPN 2026-4 — Next Phase of the Fixed Asset Review Implementation](https://www.canada.ca/en/treasury-board-secretariat/services/federal-real-property-management/real-property-policy-notices/2026-4.html).
+- **Current capture:** [current.md](https://github.com/PatLittle/TBS-Policy-Hawk/blob/96a495bbef59ae92b2e81fbd68ff010beedcbba1/data/PINs/changes/pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11/current.md).
+- **Previous evidence:** [previous.md](https://github.com/PatLittle/TBS-Policy-Hawk/blob/96a495bbef59ae92b2e81fbd68ff010beedcbba1/data/PINs/changes/pin_rppn_8e1e78be58c6_added_d9fb636b63d5_2026-12-11/previous.md) contains only an absence marker. No comparable earlier notice was found locally. The existing normalized diff shows a first capture, not an amendment to a prior notice; a before/after policy comparison and capture-count comparison would be misleading.
+- **Notice date:** November 5, 2026. **Page modified:** December 10, 2026. **Detected:** December 11, 2026; **captured:** 07:54:43 UTC that day. The notice gives no separate commencement date. Detection does not establish first publication.
+- The direct Canada.ca source was readable on December 11, 2026 (Ottawa date) and matched the archived substantive text.
+
+#### Summary
+
+TBS sets four priorities for the next phase of Fixed Asset Review (FAR) implementation and commits to aligning its activities and providing progress reports to custodian organizations' senior designated officials for real property. The notice says TBS and custodians consolidated and streamlined the original 119 recommendations from the 2017–2020 horizontal review while retaining their underlying intent.
+
+This is implementation direction for real-property custodians, their senior designated officials and functional teams. It is a PIN, not a new Policy Suite instrument. It identifies no amended policy clause, delegated authority or approval limit.
+
+#### Substantive direction
+
+| Area | Evidence in the newly captured notice | Interpretation |
+|---|---|---|
+| **Portfolio** | Prioritize portfolios aligned with program needs, value to the Crown and life-cycle management. | Custodians have a stated basis for prioritizing portfolio decisions. No disposal quota, space-reduction target or transaction deadline is specified. |
+| **Workforce** | Strengthen real-property knowledge, competencies and professional development. | Workforce capability is an explicit implementation priority; the notice sets no certification requirement or staffing level. |
+| **Governance** | Strengthen coordination, horizontal collaboration and decision-making across custodians. | Cross-custodian governance is part of the implementation approach. No new committee, approval gate or transfer of accountability is established in the text. |
+| **Data and decisions** | Improve real-property data quality, availability and use for planning, performance measurement and reporting. | Better evidence is a stated priority. The notice does not prescribe a dataset, schema, platform, quality threshold or submission schedule. |
+| **Progress reporting** | TBS will align its activities and prepare and provide reports to each custodian's senior designated official for real property. | The express reporting commitment belongs to TBS. The text does not establish a new periodic departmental return, reporting template or due date. |
+
+#### Practical effect and watch items
+
+1. **Align implementation plans:** Custodians can map their FAR work, capability needs, governance arrangements and data improvements to the four priorities. This is a practical inference from the priorities, not a specified new deliverable.
+2. **Clarify implementation details with TBS:** Confirm how the original recommendations map to the streamlined approach and how progress reports will be prepared, supplied and used. The notice provides neither a recommendation-by-recommendation crosswalk nor a reporting cadence.
+3. **Keep policy and implementation changes distinct:** The notice does not state that it supersedes another notice or rescinds the original recommendations. It references the Auditor General's 2025 office-space report as context, but establishes no specific audit-response milestones. It names no linked or amended Policy Suite instrument; an amendment to the Directive on the Management of Real Property cannot be inferred from this notice alone.
+
+**Classification:** `pin-update`; `reporting-change` (TBS progress-reporting commitment). The notice is excluded from policy-instrument composition and currency-profile counts. Its Q3 entry uses the December 11 detection/GUID date while retaining the November 5 notice date.
+
+<!-- policy-hawk:issue-549:end -->
 
 ---
