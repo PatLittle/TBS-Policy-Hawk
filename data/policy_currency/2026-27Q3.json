@@ -3,9 +3,9 @@
   "view_label": "Fiscal Q3 change view",
   "quarter": "2026-27Q3",
   "baseline_date": "2026-10-01",
-  "current_date": "2026-12-09",
+  "current_date": "2026-12-11",
   "baseline_commit": "41a31f556b5d89ea0486678d5b2cda59467c2788",
-  "current_commit": "b5dbf44037748b3810ea17a2e58f61ced52f5826",
+  "current_commit": "667ebe314cb059ef3766b09cb97a5883d43eacc5",
   "population_basis": "canonical 10-topic instrument universe; version state rolled back from data/items.csv",
   "max_age_years": 15,
   "width": 1500,
@@ -103,7 +103,7 @@
       },
       "current": {
         "count": 41,
-        "avg_age": 14.215,
+        "avg_age": 14.221,
         "bins": [
           3,
           7,
@@ -133,7 +133,7 @@
       },
       "current": {
         "count": 8,
-        "avg_age": 8.461,
+        "avg_age": 8.466,
         "bins": [
           0,
           2,
@@ -163,7 +163,7 @@
       },
       "current": {
         "count": 12,
-        "avg_age": 7.585,
+        "avg_age": 7.591,
         "bins": [
           1,
           3,
@@ -193,7 +193,7 @@
       },
       "current": {
         "count": 6,
-        "avg_age": 6.143,
+        "avg_age": 6.149,
         "bins": [
           1,
           2,
@@ -223,7 +223,7 @@
       },
       "current": {
         "count": 59,
-        "avg_age": 5.37,
+        "avg_age": 5.376,
         "bins": [
           0,
           10,
@@ -253,7 +253,7 @@
       },
       "current": {
         "count": 25,
-        "avg_age": 5.071,
+        "avg_age": 5.076,
         "bins": [
           3,
           7,
@@ -283,7 +283,7 @@
       },
       "current": {
         "count": 7,
-        "avg_age": 3.91,
+        "avg_age": 3.916,
         "bins": [
           1,
           5,
@@ -313,7 +313,7 @@
       },
       "current": {
         "count": 7,
-        "avg_age": 3.118,
+        "avg_age": 3.124,
         "bins": [
           0,
           2,
@@ -343,7 +343,7 @@
       },
       "current": {
         "count": 19,
-        "avg_age": 2.681,
+        "avg_age": 2.686,
         "bins": [
           6,
           5,
@@ -373,7 +373,7 @@
       },
       "current": {
         "count": 4,
-        "avg_age": 0.828,
+        "avg_age": 0.833,
         "bins": [
           2,
           2,
