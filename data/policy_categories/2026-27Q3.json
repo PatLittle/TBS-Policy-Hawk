@@ -1,7 +1,7 @@
 {
   "title": "Policy suite instrument composition",
   "quarter": "2026-27Q3",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "population_basis": "canonical policy-instrument universe; unique document ID; active snapshot reconstructed from Policy Hawk history",
   "classification_basis": {
     "mandatory": [
@@ -111,8 +111,8 @@
     },
     {
       "quarter": "2026-27Q3",
-      "snapshot_date": "2026-12-11",
-      "commit": "667ebe314cb059ef3766b09cb97a5883d43eacc5",
+      "snapshot_date": "2026-12-12",
+      "commit": "fcb709c4790e31db73c0158ed4799e024862454b",
       "total": 188,
       "categories": {
         "Guidelines": 58,
