@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T04:55:02Z",
+  "generated_at_utc": "2026-12-22T15:28:44Z",
   "pending_removals": {},
   "sources": [
     {
@@ -1600,7 +1600,7 @@
           "table_date": "2023-09-12",
           "notice_code": "",
           "group": "Active notices",
-          "detail_modified": "2023-10-23",
+          "detail_modified": "2026-12-22",
           "fetch_error": "",
           "filename": "Inclusive_Language_in_Job_Descriptions_and_Job_Titles.md",
           "path": "data/PINs/HRIN/Inclusive_Language_in_Job_Descriptions_and_Job_Titles.md"

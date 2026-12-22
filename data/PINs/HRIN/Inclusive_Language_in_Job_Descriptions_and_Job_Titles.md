@@ -2,12 +2,12 @@
 
 - Notice source: Human Resources Information Notices (HRIN)
 - Source page URL: https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html
-- Source page modified: 2026-07-13
+- Source page modified: 2026-12-21
 - Notice URL: https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/inclusive-language-job-descriptions-job-titles.html
-- Notice modified: 2023-10-23
+- Notice modified: 2026-12-22
 - Notice group: Active notices
 - Listed date: 2023-09-12
-- Captured at (UTC): 2026-08-26T09:00:24Z
+- Captured at (UTC): 2026-12-22T15:28:44Z
 
 ---
 
@@ -28,7 +28,7 @@ The Canadian Human Rights Act and the Canadian Charter of Rights and Freedoms ar
 - Employment Equity Act
 - Pay Equity Act
 - Canadian Gender Budgeting Act
-- Canada Labour Cod
+- Canada Labour Code
 
 Gender equality, fairness, diversity, and inclusion are not only a professional responsibility, but also a core focus of annual federal budgets, supported by the Canadian Gender Budgeting Act implemented in 2018.
 
