@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T07:54:43Z",
+  "generated_at_utc": "2026-12-22T04:55:02Z",
   "pending_removals": {},
   "sources": [
     {
@@ -1134,8 +1134,8 @@
       "short_name": "HRIN",
       "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html",
       "folder": "HRIN",
-      "source_modified": "2026-07-13",
-      "notice_count": 412,
+      "source_modified": "2026-12-21",
+      "notice_count": 413,
       "notices": [
         {
           "title": "Early Retirement Incentive (ERI) termination codes",
@@ -6080,6 +6080,18 @@
           "fetch_error": "",
           "filename": "Personal_Leave_Volunteer_Leave.md",
           "path": "data/PINs/HRIN/Personal_Leave_Volunteer_Leave.md"
+        },
+        {
+          "title": "Changes to membership dues for eight (8) Components within the Public Service Alliance of Canada (PSAC)",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-membership-dues-eight-components-within-public-service-alliance-canada.html",
+          "listing_date": "2026-12-21",
+          "table_date": "2026-12-21",
+          "notice_code": "",
+          "group": "Active notices",
+          "detail_modified": "2026-12-21",
+          "fetch_error": "",
+          "filename": "Changes_to_membership_dues_for_eight_8_Components_within_the_Public_Service_Alliance_of_Canada_PSAC.md",
+          "path": "data/PINs/HRIN/Changes_to_membership_dues_for_eight_8_Components_within_the_Public_Service_Alliance_of_Canada_PSAC.md"
         }
       ]
     },

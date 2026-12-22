@@ -1,0 +1,16 @@
+{
+  "guid": "pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21",
+  "change_type": "pin",
+  "pin_change": "added",
+  "detected_date": "2026-12-21",
+  "family": "HRIN",
+  "source_key": "human_resources_information_notices",
+  "source_title": "Human Resources Information Notices",
+  "notice_identifier": "",
+  "title": "Changes to membership dues for eight (8) Components within the Public Service Alliance of Canada (PSAC)",
+  "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-membership-dues-eight-components-within-public-service-alliance-canada.html",
+  "stable_path": "data/PINs/HRIN/Changes_to_membership_dues_for_eight_8_Components_within_the_Public_Service_Alliance_of_Canada_PSAC.md",
+  "previous_path": "data/PINs/changes/pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21/previous.md",
+  "current_path": "data/PINs/changes/pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21/current.md",
+  "metadata_path": "data/PINs/changes/pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21/change.json"
+}

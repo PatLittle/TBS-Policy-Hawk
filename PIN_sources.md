@@ -137,9 +137,9 @@ Generated from the live source pages listed below.
 
 ## [Human Resources Information Notices (HRIN)](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html)
 
-> Date modified: 2026-07-13
+> Date modified: 2026-12-21
 
-> Notices: 412
+> Notices: 413
 
 <details>
 <summary>Notice table</summary>
@@ -558,6 +558,7 @@ Generated from the live source pages listed below.
 |2007-07-04|Archived notices|UCCO-SACC-CSN – Change to Membership Dues|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-membership-dues-union-canadian-correctional-officers.html|
 |2006-01-09|Archived notices|Union Dues Increase – Canadian Association of Professional Employees (CAPE)|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/union-dues-increase-canadian-association-professional-employees.html|
 |2001-11-30|Archived notices|Personal Leave/Volunteer Leave|https://webarchiveweb.wayback.bac-lac.canada.ca/web/20250805150040/https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/personal-leave-volunteer-leave.html|
+|2026-12-21|Active notices|Changes to membership dues for eight (8) Components within the Public Service Alliance of Canada (PSAC)|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-membership-dues-eight-components-within-public-service-alliance-canada.html|
 
 </details>
 
