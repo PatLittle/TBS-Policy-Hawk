@@ -23,7 +23,7 @@ Replaces the 2024 Cabinet Directive on Regulatory and Permitting Efficiency for 
 - Status: In Force
 - Date Published: 2018-06-28
 - Date of effect: 2018-09-01
-- Date last modified: 2026-10-21
+- Date last modified: 2026-12-23
 
 Sets expectations for developing, managing, and reviewing federal regulations. Section 9.0 establishes the effective date. The source announces replacement by the Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction on **2026-12-31**; this is a future replacement, so CDR remains In Force as of 2026-10-22.
 
@@ -73,7 +73,7 @@ Sets a coordinated response to threats to federal general elections. Its inciden
 - Status: Announced
 - Date Published: 2026-10-21
 - Date of effect: 2026-12-31
-- Date last modified: 2026-10-21
+- Date last modified: 2026-12-23
 
 Replacement reported for: [Cabinet Directive on Regulation (CDR)](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html). Source assessment: announced.
 

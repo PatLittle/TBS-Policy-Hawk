@@ -16,16 +16,16 @@
     },
     "ce73825af5be429b": {
       "url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html",
-      "current": "data/CabinetDirectives/CD_Regulation20180628/captures/20261022/current.md",
-      "fingerprint": "fc733f9bb91d9222b236efeeb1bf94dd5eb427c17cb0e8984a3894e587d44e44",
-      "event": "cabdir_ce73825af5be429b_2026-10-22_2e29778f9ee75942",
+      "archive": "CD_Regulation20180628",
+      "current": "data/CabinetDirectives/CD_Regulation20180628/captures/20261223/current.md",
+      "fingerprint": "36252aa2486f70c245bb79f543134660ed67374fd1ee800059805f9a9531de66",
+      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html",
+      "event": "CD_Regulation20180628_changed_20261223",
       "metadata": {
         "Status": "In Force",
         "Date Published": "2018-06-28",
         "Date of effect": "2018-09-01"
-      },
-      "archive": "CD_Regulation20180628",
-      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html"
+      }
     },
     "cc6dea83d9724ab6": {
       "url": "https://www.canada.ca/en/services/environment/conservation/sustainability/strategic-environmental-economic-assessment/cabinet-directive.html",
@@ -68,16 +68,16 @@
     },
     "5100844d79f6319c": {
       "url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html",
-      "current": "data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261022/current.md",
-      "fingerprint": "aa11647568055f4eda80a906ac3f235c37927977d14dbfdfc2bd979ff04f9a61",
-      "event": "cabdir_5100844d79f6319c_2026-10-22_0528dd23f0c7a711",
+      "archive": "CD_RegCompRedTape20261021",
+      "current": "data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261223/current.md",
+      "fingerprint": "d1990ed1f0d2114f27cc60982d47ba303b3aea7fa5637f5c7560cf48bc58318e",
+      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html",
+      "event": "CD_RegCompRedTape20261021_changed_20261223",
       "metadata": {
         "Status": "Announced",
         "Date Published": "2026-10-21",
         "Date of effect": "2026-12-31"
-      },
-      "archive": "CD_RegCompRedTape20261021",
-      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html"
+      }
     }
   },
   "events": {
@@ -223,6 +223,44 @@
         "Status": "In Force",
         "Date Published": "2026-09-21",
         "Date of effect": "Unknown"
+      },
+      "issue_number": null,
+      "complete": false
+    },
+    "CD_Regulation20180628_changed_20261223": {
+      "guid": "CD_Regulation20180628_changed_20261223",
+      "title": "Cabinet Directive on Regulation (CDR)",
+      "url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html",
+      "detected_date": "2026-12-23",
+      "change_type": "changed",
+      "previous_url": "",
+      "current": "data/CabinetDirectives/CD_Regulation20180628/captures/20261223/current.md",
+      "previous": "data/CabinetDirectives/CD_Regulation20180628/captures/20261223/previous.md",
+      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html",
+      "previous_resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html",
+      "metadata": {
+        "Status": "In Force",
+        "Date Published": "2018-06-28",
+        "Date of effect": "2018-09-01"
+      },
+      "issue_number": null,
+      "complete": false
+    },
+    "CD_RegCompRedTape20261021_changed_20261223": {
+      "guid": "CD_RegCompRedTape20261021_changed_20261223",
+      "title": "Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction",
+      "url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html",
+      "detected_date": "2026-12-23",
+      "change_type": "changed",
+      "previous_url": "",
+      "current": "data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261223/current.md",
+      "previous": "data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261223/previous.md",
+      "resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html",
+      "previous_resolved_url": "https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html",
+      "metadata": {
+        "Status": "Announced",
+        "Date Published": "2026-10-21",
+        "Date of effect": "2026-12-31"
       },
       "issue_number": null,
       "complete": false
