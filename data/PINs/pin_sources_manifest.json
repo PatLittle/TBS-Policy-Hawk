@@ -1,13 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-24T15:17:59Z",
-  "pending_removals": {
-    "human_resources_information_notices": {
-      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html": 1,
-      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2014.html": 1,
-      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html": 1
-    }
-  },
+  "generated_at_utc": "2026-12-24T21:00:24Z",
+  "pending_removals": {},
   "sources": [
     {
       "key": "service_digital_announcements",
@@ -1141,7 +1135,7 @@
       "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html",
       "folder": "HRIN",
       "source_modified": "2026-12-24",
-      "notice_count": 413,
+      "notice_count": 410,
       "notices": [
         {
           "title": "Early Retirement Incentive (ERI) termination codes",
@@ -2920,18 +2914,6 @@
           "path": "data/PINs/HRIN/Living_Cost_Differential_LCD_Survey_Results_for_Yukon_and_Northern_British_Columbia.md"
         },
         {
-          "title": "Student Rates of Pay for 2017",
-          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html",
-          "listing_date": "2017-05-01",
-          "table_date": "2017-05-01",
-          "notice_code": "",
-          "group": "Active notices",
-          "detail_modified": "2017-04-25",
-          "fetch_error": "",
-          "filename": "Student_Rates_of_Pay_for_2017.md",
-          "path": "data/PINs/HRIN/Student_Rates_of_Pay_for_2017.md"
-        },
-        {
           "title": "Information Notice – Consumer Price Index for Utilities Update – Isolated Posts and Government Housing Directive (IPGHD)",
           "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/consumer-price-index-utilities-update-isolated-posts-government-housing-directive.html",
           "listing_date": "2017-04-01",
@@ -3568,18 +3550,6 @@
           "path": "data/PINs/HRIN/Policy_Interpretation_of_the_Human_Resources_Management_Group_Allocation_Specific_to_the_Personnel_Administration_PE_Classification_Standard.md"
         },
         {
-          "title": "Student Rates of Pay for 2014",
-          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2014.html",
-          "listing_date": "2014-01-04",
-          "table_date": "2014-01-04",
-          "notice_code": "",
-          "group": "Active notices",
-          "detail_modified": "2014-09-26",
-          "fetch_error": "",
-          "filename": "Student_Rates_of_Pay_for_2014.md",
-          "path": "data/PINs/HRIN/Student_Rates_of_Pay_for_2014.md"
-        },
-        {
           "title": "Implementation of the new Law Practitioner (LP) Classification Standard – Conversion",
           "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/implementation-new-law-practitioner-classification-standard-conversion.html",
           "listing_date": "2013-12-16",
@@ -3938,18 +3908,6 @@
           "fetch_error": "",
           "filename": "Rescission_of_Membership_Fees_Policy.md",
           "path": "data/PINs/HRIN/Rescission_of_Membership_Fees_Policy.md"
-        },
-        {
-          "title": "Revised Student Rates of Pay for 2012 and 2013",
-          "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html",
-          "listing_date": "2012-03-05",
-          "table_date": "2012-03-05",
-          "notice_code": "",
-          "group": "Active notices",
-          "detail_modified": "2012-04-04",
-          "fetch_error": "",
-          "filename": "Revised_Student_Rates_of_Pay_for_2012_and_2013.md",
-          "path": "data/PINs/HRIN/Revised_Student_Rates_of_Pay_for_2012_and_2013.md"
         },
         {
           "title": "Time Off for Personal Medical and Dental Appointments",

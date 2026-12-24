@@ -1,0 +1,16 @@
+{
+  "guid": "pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24",
+  "change_type": "pin",
+  "pin_change": "removed",
+  "detected_date": "2026-12-24",
+  "family": "HRIN",
+  "source_key": "human_resources_information_notices",
+  "source_title": "Human Resources Information Notices",
+  "notice_identifier": "",
+  "title": "Revised Student Rates of Pay for 2012 and 2013",
+  "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html",
+  "stable_path": "data/PINs/HRIN/Revised_Student_Rates_of_Pay_for_2012_and_2013.md",
+  "previous_path": "data/PINs/changes/pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24/previous.md",
+  "current_path": "data/PINs/changes/pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24/current.md",
+  "metadata_path": "data/PINs/changes/pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24/change.json"
+}

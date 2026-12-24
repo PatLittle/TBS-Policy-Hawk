@@ -1,0 +1,16 @@
+{
+  "guid": "pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24",
+  "change_type": "pin",
+  "pin_change": "removed",
+  "detected_date": "2026-12-24",
+  "family": "HRIN",
+  "source_key": "human_resources_information_notices",
+  "source_title": "Human Resources Information Notices",
+  "notice_identifier": "",
+  "title": "Student Rates of Pay for 2017",
+  "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html",
+  "stable_path": "data/PINs/HRIN/Student_Rates_of_Pay_for_2017.md",
+  "previous_path": "data/PINs/changes/pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24/previous.md",
+  "current_path": "data/PINs/changes/pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24/current.md",
+  "metadata_path": "data/PINs/changes/pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24/change.json"
+}

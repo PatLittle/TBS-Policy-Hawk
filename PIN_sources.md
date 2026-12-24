@@ -137,9 +137,9 @@ Generated from the live source pages listed below.
 
 ## [Human Resources Information Notices (HRIN)](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html)
 
-> Date modified: 2026-12-21
+> Date modified: 2026-12-24
 
-> Notices: 413
+> Notices: 410
 
 <details>
 <summary>Notice table</summary>
@@ -294,7 +294,6 @@ Generated from the live source pages listed below.
 |2017-07-07|Active notices|Changes to the leave reporting system, new leave code (EL group): leave with pay for routine medical appointments for specially trained animals|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-leave-reporting-system-el-group.html|
 |2017-06-05|Active notices|Changes to the leave reporting system, new leave code for the PC group for professional development|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-leave-reporting-system-pc-group.html|
 |2017-06-01|Active notices|Living Cost Differential (LCD) Survey Results for Yukon and Northern British Columbia|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/living-cost-differential-survey-results-yukon-territory-northern-british-columbia-region.html|
-|2017-05-01|Active notices|Student Rates of Pay for 2017|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html|
 |2017-04-01|Active notices|Information Notice – Consumer Price Index for Utilities Update – Isolated Posts and Government Housing Directive (IPGHD)|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/consumer-price-index-utilities-update-isolated-posts-government-housing-directive.html|
 |2017-04-01|Active notices|Living Cost Differential (LCD) Survey Results for the Alberta|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/living-cost-differential-survey-results-alberta-2017.html|
 |2017-04-01|Active notices|Vacation Travel Assistance Update|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/vacation-travel-assistance-update-april-2017.html|
@@ -348,7 +347,6 @@ Generated from the live source pages listed below.
 |2014-02-07|Active notices|Terms and conditions of employment for the employees who occupy excluded positions in the Law Practitioner Group|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/terms-conditions-employment-employees-occupy-excluded-positions-law-practitioner-group.html|
 |2014-02-04|Active notices|The Professional Association of Foreign Service Officers – Changes to Membership Dues|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/professional-association-foreign-service-officers-changes-membership-dues.html|
 |2014-01-15|Active notices|Policy Interpretation of the Human Resources Management Group Allocation Specific to the Personnel Administration (PE) Classification Standard|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/interpretation-human-resources-management-group-allocation-specific-personnel-administration-classification-standard.html|
-|2014-01-04|Active notices|Student Rates of Pay for 2014|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2014.html|
 |2013-12-16|Active notices|Implementation of the new Law Practitioner (LP) Classification Standard – Conversion|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/implementation-new-law-practitioner-classification-standard-conversion.html|
 |2013-12-03|Active notices|Rates of Pay and Terms and Conditions of Employment Modifications for Excluded Employees of Certain Specific Occupational Groups|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/rates-pay-terms-conditions-employment-modifications-excluded-employees-certain-specific-occupational-groups.html|
 |2013-10-30|Active notices|Rates of Pay and Terms and Conditions of Employment Modifications for Excluded Employees of Certain Specific Occupational Groups|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/rates-pay-terms-conditions-employment-modifications-excluded-employees-certain-specific-occupational-groups-october-2013.html|
@@ -379,7 +377,6 @@ Generated from the live source pages listed below.
 |2012-05-04|Active notices|Information Bulletin: Continuous Employment, Continuous Service and Continuous/Discontinuous Service|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/continuous-employment-continuous-service-continuous-discontinuous-service.html|
 |2012-04-19|Active notices|Garnishment|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/garnishment.html|
 |2012-03-30|Active notices|Rescission of Membership Fees Policy|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/rescission-membership-fees-policy.html|
-|2012-03-05|Active notices|Revised Student Rates of Pay for 2012 and 2013|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html|
 |2012-02-14|Active notices|Time Off for Personal Medical and Dental Appointments|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/time-off-personal-medical-dental-appointments.html|
 |2011-12-16|Active notices|Recovery of Amounts Due to the Crown|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/recovery-amounts-due-crown.html|
 |2011-08-25|Active notices|Applied Science and Patent Examination (SP) Collective Agreement – Travelling Time|https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/applied-science-patent-examination-collective-agreement-travelling-time.html|
