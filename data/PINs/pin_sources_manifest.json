@@ -1,7 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T15:28:44Z",
-  "pending_removals": {},
+  "generated_at_utc": "2026-12-24T15:17:59Z",
+  "pending_removals": {
+    "human_resources_information_notices": {
+      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html": 1,
+      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2014.html": 1,
+      "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html": 1
+    }
+  },
   "sources": [
     {
       "key": "service_digital_announcements",
@@ -1134,7 +1140,7 @@
       "short_name": "HRIN",
       "url": "https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html",
       "folder": "HRIN",
-      "source_modified": "2026-12-21",
+      "source_modified": "2026-12-24",
       "notice_count": 413,
       "notices": [
         {
