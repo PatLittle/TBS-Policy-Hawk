@@ -30,7 +30,7 @@ The profile contains **188 current policy instruments** across the ten reporting
 
 The age profile differs sharply across topics. **People management** has the oldest current-version population, averaging **14.3 years**; 68.3% of its instruments are at least five years since their current version, including 48.8% at 10+ years. **Government security** also has a comparatively older profile at **8.5 years** on average, with 75.0% at five years or more. By contrast, **Communications & Federal Identity** averages just **0.9 years**, with 100.0% of instruments revised within the last three years; **Investment Management** is also relatively recent at **2.7 years** on average. These are differences in recency of the current versions, not assessments of policy quality or effectiveness.
 
-Investment Management accounts for the quarter’s only recorded instrument modification across the ten topics. Its 19 instruments represent 10.1% of the suite. The five HR notice events and two Cabinet Directive page updates detected December 21–24 fall outside these totals.
+In 2026-27Q3, the profile records one instrument modified in **Investment Management**.
 <!-- policy-hawk:currency-profile-synopsis:end -->
 
 - **Muted upper rows** show the start-of-quarter baseline (2026-10-01).
