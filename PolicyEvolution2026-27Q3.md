@@ -28,13 +28,13 @@ This quarter-level view tracks the **currency and change profile of the policy s
 
 The profile contains **188 current policy instruments** across the ten reporting topics. **Financial management** is the largest area with 59 instruments (31.4% of the suite), followed by **People management** with 41 (21.8%) and **Service and digital** with 25 (13.3%). Together, those three areas account for **66.5%** of current instruments. At the other end of the distribution, **Communications & Federal Identity** contains 4 instruments (2.1%).
 
-The age profile differs sharply across topics. **People management** has the oldest current-version population, averaging **14.2 years**; 68.3% of its instruments are at least five years since their current version, including 48.8% at 10+ years. **Government security** also has a comparatively older profile at **8.5 years** on average, with 75.0% at five years or more. By contrast, **Communications & Federal Identity** averages just **0.8 years**, with 100.0% of instruments revised within the last three years; **Investment Management** is also relatively recent at **2.7 years** on average. These are differences in recency of the current versions, not assessments of policy quality or effectiveness.
+The age profile differs sharply across topics. **People management** has the oldest current-version population, averaging **14.3 years**; 68.3% of its instruments are at least five years since their current version, including 48.8% at 10+ years. **Government security** also has a comparatively older profile at **8.5 years** on average, with 75.0% at five years or more. By contrast, **Communications & Federal Identity** averages just **0.9 years**, with 100.0% of instruments revised within the last three years; **Investment Management** is also relatively recent at **2.7 years** on average. These are differences in recency of the current versions, not assessments of policy quality or effectiveness.
 
-In 2026-27Q3, the profile records one instrument modified in **Investment Management**.
+Investment Management accounts for the quarter’s only recorded instrument modification across the ten topics. Its 19 instruments represent 10.1% of the suite. The five HR notice events and two Cabinet Directive page updates detected December 21–24 fall outside these totals.
 <!-- policy-hawk:currency-profile-synopsis:end -->
 
 - **Muted upper rows** show the start-of-quarter baseline (2026-10-01).
-- **Saturated lower rows** show the current snapshot (2026-12-11).
+- **Saturated lower rows** show the current snapshot (2026-12-27).
 - Quarter-to-date changes are shown as **added** (green), **modified** (yellow), and **deleted** (red) instruments.
 - The lollipop chart compares average current-version age at the baseline and current snapshot.
 - The distribution strips group current-version ages into `<12 months`, `1–3 years`, `3–5 years`, `5–10 years`, and `10+ years`.
@@ -49,7 +49,7 @@ This view counts each **unique active policy instrument in force once**, using d
 
 ![Policy suite instrument composition](screenshots/tbs_policy_hawk_category_history_2026-27Q3.svg)
 
-As of **2026-12-25**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
+As of **2026-12-27**, the suite contains **188 instruments**: **Guidelines 58**, **Directive 47**, **Standard 37**, **Policy 27**, **Guide 15**, **Policy framework 4**.
 
 ### Instrument purpose, alignment and audience
 
@@ -61,7 +61,7 @@ Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives o
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **515 notices** in its PIN source collections as of **2026-12-25** ([current PIN_sources.md](PIN_sources.md)):
+Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **515 notices** in its PIN source collections as of **2026-12-27** ([current PIN_sources.md](PIN_sources.md)):
 
 - Policy on Service and Digital Announcements (PSDA): **18**
 - Contracting policy notices (CPN): **48**
@@ -423,5 +423,225 @@ This is implementation direction for real-property custodians, their senior desi
 **Classification:** `pin-update`; `reporting-change` (TBS progress-reporting commitment). The notice is excluded from policy-instrument composition and currency-profile counts. Its Q3 entry uses the December 11 detection/GUID date while retaining the November 5 notice date.
 
 <!-- policy-hawk:issue-549:end -->
+
+---
+
+<!-- policy-hawk:issue-551:start -->
+## 2026-12-21 - Changes to membership dues for eight (8) Components within the Public Service Alliance of Canada (PSAC)
+
+**Issue:** [#551](https://github.com/PatLittle/TBS-Policy-Hawk/issues/551)<br>
+**Category:** PIN (HRIN)<br>
+**GUID:** `pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21`<br>
+**Change type:** pin_added
+
+### Policy change analysis
+
+[HRIN notice](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/changes-membership-dues-eight-components-within-public-service-alliance-canada.html) · [First-capture marker](https://github.com/PatLittle/TBS-Policy-Hawk/blob/37eca743548bb2cabc9aab76519a9f8ed493f0cc/data/PINs/changes/pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21/previous.md) · [Current capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/37eca743548bb2cabc9aab76519a9f8ed493f0cc/data/PINs/changes/pin_hrin_130feb66caf7_added_56da69bf367e_2026-12-21/current.md)
+
+#### Summary
+
+The November 13, 2026 bulletin announces automatic changes to monthly PSAC component dues effective **January 1, 2027**. TBS listed and modified the notice on December 21. Policy Hawk captured it on December 22 UTC. The archive contains a first-capture placeholder, so the comparisons below use rates stated in the bulletin.
+
+| PSAC component | Previous | From January 1 |
+|---|---:|---:|
+| Transportation (UCTE) | 0.7368% | 0.7499% |
+| Safety and Justice (USJE) | 0.7179% | 0.7373%, plus the unchanged $5 monthly strike rate |
+| National Employees (UNE) | 0.6242% | 0.6254% |
+| Taxation (UTE) | $22.70 | $26.36 |
+| Agriculture (AGR) | 0.7067% | **0.7051%** |
+| Health and Environment (UHEW) | 0.4907% | 0.5929% |
+| Veterans’ Affairs (UVAE) | 0.6993% | 0.6993% plus $2.63 per month |
+| Customs and Immigration (CIU) | 0.44967% plus $3.11 | 0.44967% plus $6.55 |
+
+#### Practical effect
+
+The opening says all members face increases, but the Agriculture entry specifies a decrease. Compensation teams should use the component details when explaining deductions. The notice requires no manual action and directs employee questions to the relevant [PSAC component](https://psacunion.ca/components). It identifies no change to salary rates or Treasury Board policy.
+
+**Classification** `pin-update`
+
+<!-- policy-hawk:issue-551:end -->
+
+---
+
+<!-- policy-hawk:issue-552:start -->
+## 2026-12-22 - Inclusive Language in Job Descriptions and Job Titles
+
+**Issue:** [#552](https://github.com/PatLittle/TBS-Policy-Hawk/issues/552)<br>
+**Category:** PIN (HRIN)<br>
+**GUID:** `pin_hrin_77198fb2b8fe_changed_a99aa69ac309_2026-12-22`<br>
+**Change type:** pin_changed
+
+### Policy change analysis
+
+[HRIN notice](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/inclusive-language-job-descriptions-job-titles.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/bb64f38f9d6fe6646206c6eed1b394aa413e5697/data/PINs/changes/pin_hrin_77198fb2b8fe_changed_a99aa69ac309_2026-12-22/previous.md) · [Current capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/bb64f38f9d6fe6646206c6eed1b394aa413e5697/data/PINs/changes/pin_hrin_77198fb2b8fe_changed_a99aa69ac309_2026-12-22/current.md)
+
+#### Summary
+
+The December 22, 2026 revision corrects one legislative reference in the September 12, 2023 HR bulletin. The August 26 and December 22 captures otherwise differ only in page and capture dates.
+
+| Area | Previous | Current | Interpretation |
+|---|---|---|---|
+| Background | Canada Labour Cod | Canada Labour Code | Restores the final letter of an existing reference. |
+| Application | New and updated job descriptions and titles in the core public administration | Unchanged | No new review cycle or implementation date. |
+
+#### Practical effect
+
+HR and classification teams can continue using the same inclusive writing guidance, including OCHRO’s advice on gender-inclusive French when neutral wording is impractical. The edit creates no requirement to reopen completed classifications.
+
+**Classification** `pin-update`, `reference-update`, `administrative-cleanup`
+
+<!-- policy-hawk:issue-552:end -->
+
+---
+
+<!-- policy-hawk:issue-553:start -->
+## 2026-12-23 - Cabinet Directive on Regulation (CDR)
+
+**Issue:** [#553](https://github.com/PatLittle/TBS-Policy-Hawk/issues/553)<br>
+**Category:** Cabinet Directive<br>
+**GUID:** `CD_Regulation20180628_changed_20261223`<br>
+**Change type:** Existing source change
+
+### Policy change analysis
+
+[Cabinet Directive](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/db77441472a29f16eb0a5c0ac6325105f1db50d9/data/CabinetDirectives/CD_Regulation20180628/captures/20261223/previous.md) · [Current capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/db77441472a29f16eb0a5c0ac6325105f1db50d9/data/CabinetDirectives/CD_Regulation20180628/captures/20261223/current.md)
+
+#### Summary
+
+The outgoing Cabinet Directive on Regulation remains in force until the December 31, 2026 transition. Its revised introduction links to the successor and announces plans to replace all policies under the outgoing directive. Both pages were modified and captured on December 23.
+
+| Area | Before | After | Interpretation |
+|---|---|---|---|
+| Commencement | December 31 replacement announced | Same date, with a link to the successor | No change to timing. |
+| Supporting policies | No transition instructions in the opening notice | All policies under the outgoing directive will be replaced. Consult [GC Wiki](https://wiki.gccollab.ca/Cabinet_Directive_on_Regulation_%28CDR%29) for interim policies. | The notice gives no individual replacement dates. |
+
+#### Practical effect
+
+For files crossing December 31, regulatory teams should check which interim instructions apply before relying on earlier references, such as the Policy on Regulatory Development for impact statements. The notice alone does not establish that each supporting policy has already expired. The operative sections are unchanged. This is the same transition described in [#554](https://github.com/PatLittle/TBS-Policy-Hawk/issues/554) and announced in [#527](https://github.com/PatLittle/TBS-Policy-Hawk/issues/527).
+
+**Classification** `reference-update`, implementation clarification
+
+<!-- policy-hawk:issue-553:end -->
+
+---
+
+<!-- policy-hawk:issue-554:start -->
+## 2026-12-23 - Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction
+
+**Issue:** [#554](https://github.com/PatLittle/TBS-Policy-Hawk/issues/554)<br>
+**Category:** Cabinet Directive<br>
+**GUID:** `CD_RegCompRedTape20261021_changed_20261223`<br>
+**Change type:** Existing source change
+
+### Policy change analysis
+
+[Cabinet Directive](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/db77441472a29f16eb0a5c0ac6325105f1db50d9/data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261223/previous.md) · [Current capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/db77441472a29f16eb0a5c0ac6325105f1db50d9/data/CabinetDirectives/CD_RegCompRedTape20261021/captures/20261223/current.md)
+
+#### Summary
+
+The directive announced on October 21, 2026 still takes effect on December 31. Its revised introduction links back to the outgoing directive and directs regulators to interim policies while the supporting policies are replaced. Both pages were modified and captured on December 23.
+
+| Area | Before | After | Interpretation |
+|---|---|---|---|
+| Commencement | December 31 replacement announced | Same date, with a link to the predecessor | No change to timing. |
+| Supporting policies | No transition instructions in the opening notice | All policies under the outgoing directive will be replaced. Consult [GC Wiki](https://wiki.gccollab.ca/Cabinet_Directive_on_Regulation_%28CDR%29) for interim policies. | The notice gives no individual replacement dates. |
+
+#### Practical effect
+
+Teams preparing to implement the new directive should check the interim policies before updating templates or approval checklists. The notice gives no new reporting deadline or approval threshold. The operative sections are unchanged. This is the same transition described in [#553](https://github.com/PatLittle/TBS-Policy-Hawk/issues/553) and announced in [#527](https://github.com/PatLittle/TBS-Policy-Hawk/issues/527).
+
+**Classification** `reference-update`, implementation clarification
+
+<!-- policy-hawk:issue-554:end -->
+
+---
+
+<!-- policy-hawk:issue-555:start -->
+## 2026-12-24 - Student Rates of Pay for 2017
+
+**Issue:** [#555](https://github.com/PatLittle/TBS-Policy-Hawk/issues/555)<br>
+**Category:** PIN (HRIN)<br>
+**GUID:** `pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24`<br>
+**Change type:** pin_removed
+
+### Policy change analysis
+
+[HRIN notice](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2017.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24/previous.md) · [Delisting record](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_041c16ebbacf_removed_9bbbd7d21c09_2026-12-24/current.md)
+
+#### Summary
+
+The [HR information notices index](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html) no longer lists this bulletin. Policy Hawk recorded its absence after two successful checks on the monitoring cycle ending December 24, 2026. On **December 27**, the index still omitted it and the direct link returned **HTTP 200** with the notice text and no redirect.
+
+#### Historical direction
+
+The April 12, 2017 bulletin announced a 5.5% increase over 2014 rates effective May 1, 2017. It also allowed the university rate for students attending college as part of a recognized university degree program.
+
+#### Practical effect
+
+The notice is **delisted but directly accessible**. For historical pay reviews, retain the direct link and August 26 archive. The December record is a listing-removal marker, so there is no comparable new notice text to diff. Delisting establishes neither formal rescission nor a change to current student pay rates.
+
+**Classification** `pin-update`, `administrative-cleanup` (index change)
+
+<!-- policy-hawk:issue-555:end -->
+
+---
+
+<!-- policy-hawk:issue-556:start -->
+## 2026-12-24 - Student Rates of Pay for 2014
+
+**Issue:** [#556](https://github.com/PatLittle/TBS-Policy-Hawk/issues/556)<br>
+**Category:** PIN (HRIN)<br>
+**GUID:** `pin_hrin_d4fe8da39587_removed_dfee9ef924f4_2026-12-24`<br>
+**Change type:** pin_removed
+
+### Policy change analysis
+
+[HRIN notice](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/student-rates-pay-2014.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_d4fe8da39587_removed_dfee9ef924f4_2026-12-24/previous.md) · [Delisting record](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_d4fe8da39587_removed_dfee9ef924f4_2026-12-24/current.md)
+
+#### Summary
+
+The [HR information notices index](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html) no longer lists this bulletin. Policy Hawk recorded its absence after two successful checks on the monitoring cycle ending December 24, 2026. On **December 27**, the index still omitted it and the direct link returned **HTTP 200** with the notice text and no redirect.
+
+#### Historical direction
+
+The February 4, 2014 bulletin announced a 1.5% increase over the 2013 rates for Treasury Board student employment programs, effective January 1, 2014. The later [2017 bulletin](https://github.com/PatLittle/TBS-Policy-Hawk/issues/555) used these rates as its comparison point.
+
+#### Practical effect
+
+The notice is **delisted but directly accessible**. For historical pay reviews, retain the direct link and August 26 archive. The December record is a listing-removal marker, so there is no comparable new notice text to diff. Delisting establishes neither formal rescission nor a change to current student pay rates.
+
+**Classification** `pin-update`, `administrative-cleanup` (index change)
+
+<!-- policy-hawk:issue-556:end -->
+
+---
+
+<!-- policy-hawk:issue-557:start -->
+## 2026-12-24 - Revised Student Rates of Pay for 2012 and 2013
+
+**Issue:** [#557](https://github.com/PatLittle/TBS-Policy-Hawk/issues/557)<br>
+**Category:** PIN (HRIN)<br>
+**GUID:** `pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24`<br>
+**Change type:** pin_removed
+
+### Policy change analysis
+
+[HRIN notice](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice/revised-student-rates-pay-2012-2013.html) · [Previous capture](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24/previous.md) · [Delisting record](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/changes/pin_hrin_9975d8806b6e_removed_d343b1ed5700_2026-12-24/current.md)
+
+#### Summary
+
+The [HR information notices index](https://www.canada.ca/en/treasury-board-secretariat/services/information-notice.html) no longer lists this bulletin. Policy Hawk recorded its absence after two successful checks on the monitoring cycle ending December 24, 2026. On **December 27**, the index still omitted it and the direct link returned **HTTP 200** with the notice text and no redirect.
+
+#### Historical direction
+
+The March 5, 2012 bulletin described a 1.5% increase effective January 1, 2012 and another 1.5% for 2013. It removed step 1 for secondary students and took the Inshore Rescue Boat grid out of the departmental program schedule. It allowed Fisheries and Oceans to continue administering rates under departmental authority in the Terms and Conditions of Employment for Students.
+
+#### Practical effect
+
+The notice is **delisted but directly accessible**. For historical pay reviews, retain the direct link and August 26 archive. The December record is a listing-removal marker, so there is no comparable new notice text to diff. Delisting establishes neither formal rescission nor a change to current student pay or departmental authority.
+
+**Classification** `pin-update`, `administrative-cleanup` (index change)
+
+<!-- policy-hawk:issue-557:end -->
 
 ---

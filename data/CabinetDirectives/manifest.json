@@ -243,8 +243,8 @@
         "Date Published": "2018-06-28",
         "Date of effect": "2018-09-01"
       },
-      "issue_number": null,
-      "complete": false
+      "issue_number": 553,
+      "complete": true
     },
     "CD_RegCompRedTape20261021_changed_20261223": {
       "guid": "CD_RegCompRedTape20261021_changed_20261223",
@@ -262,8 +262,8 @@
         "Date Published": "2026-10-21",
         "Date of effect": "2026-12-31"
       },
-      "issue_number": null,
-      "complete": false
+      "issue_number": 554,
+      "complete": true
     }
   }
 }
