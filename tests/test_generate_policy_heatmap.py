@@ -116,7 +116,7 @@ class HeatmapDataTests(unittest.TestCase):
     def test_pin_has_a_distinct_instrument_color(self):
         self.assertEqual(
             generate_policy_heatmap.INSTRUMENT_COLORS["PIN"],
-            "#7a3e9d",
+            "#e89517",
         )
 
     def test_collect_counts_uses_publication_dates_within_period(self):

@@ -7,7 +7,7 @@ import json
 import re
 import subprocess
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from build_policy_currency_quarter import (
@@ -81,6 +81,18 @@ PIN_FAMILIES = (
 )
 
 
+PIN_MANIFEST = "data/PINs/pin_sources_manifest.json"
+# Closest supplied snapshots for quarter-end reporting. Preserve actual capture dates.
+PIN_REFS = {
+    date(2026, 6, 30): "1d21738ffaa18a4dc6c7693936bb328b6c7d8404",
+    date(2026, 9, 30): "f0fca821e4224a62c304104b00c8d957d6be941b",
+}
+PIN_COLORS = {
+    "HRIN": "#1267D8", "CPN": "#168A50", "ATIPN": "#e89517", "PSDA": "#754DB5",
+    "RPPN": "#C53F55", "SPIN": "#008B95", "PMPN": "#344563",
+}
+
+
 def run_git(*args: str) -> str:
     return subprocess.check_output(["git", *args], text=True).strip()
 
@@ -93,38 +105,45 @@ def commit_at_or_before(snapshot: date) -> str:
 
 
 def read_at(ref: str, path: str) -> str:
-    return subprocess.check_output(["git", "show", f"{ref}:{path}"], text=True)
+    return subprocess.check_output(["git", "show", f"{ref}:{path}"], encoding="utf-8")
 
 
-def pin_counts(snapshot: date, current: bool) -> tuple[dict[str, int], str]:
-    if current:
-        source = Path("PIN_sources.md").read_text(encoding="utf-8")
-        source_ref = "[current PIN_sources.md](PIN_sources.md)"
-    else:
-        ref = run_git(
-            "rev-list", "-1", f"--before={snapshot.isoformat()}T23:59:59Z", "HEAD", "--", "PIN_sources.md"
-        )
-        if not ref:
-            raise RuntimeError(f"No PIN_sources.md version on or before {snapshot}")
-        source = read_at(ref, "PIN_sources.md")
-        source_ref = (
-            f"[PIN_sources.md at {ref[:10]}]"
-            f"(https://github.com/PatLittle/TBS-Policy-Hawk/blob/{ref}/PIN_sources.md)"
-        )
-
-    counts = {}
-    for name, acronym in PIN_FAMILIES:
-        pattern = (
-            rf"^## \[{re.escape(name)} \({acronym}\)\]\([^\n]+\)"
-            rf"(?:(?!^## ).)*?^> Notices: (\d+)[ \t]*$"
-        )
-        match = re.search(pattern, source, re.DOTALL | re.MULTILINE)
-        if not match:
-            if acronym == "PMPN" and not current:
-                continue
-            raise ValueError(f"Missing notice count for {name} in {source_ref}")
-        counts[name] = int(match.group(1))
-    return counts, source_ref
+def pin_history(quarters, current: bool) -> dict:
+    rows = []
+    for label, day in quarters:
+        if day < min(PIN_REFS):
+            continue
+        if current and label == quarters[-1][0]:
+            raw = Path(PIN_MANIFEST).read_text(encoding="utf-8")
+            ref = run_git("log", "-1", "--format=%H", "--", PIN_MANIFEST)
+            if run_git("hash-object", PIN_MANIFEST) != run_git("rev-parse", f"HEAD:{PIN_MANIFEST}"):
+                ref = None  # Policy Watch may have just refreshed the working copy.
+        else:
+            ref = PIN_REFS.get(day) or run_git(
+                "rev-list", "-1", f"--before={day}T23:59:59Z", "HEAD", "--", PIN_MANIFEST
+            )
+            raw = read_at(ref, PIN_MANIFEST)
+        manifest = json.loads(raw)
+        counts = {}
+        for source in manifest["sources"]:
+            key = source["short_name"]
+            if key in counts or key not in PIN_COLORS or source["notice_count"] != len(source["notices"]):
+                raise ValueError(f"Invalid PIN family or count for {key} in {label}")
+            counts[key] = source["notice_count"]
+        missing = set(PIN_COLORS) - counts.keys()
+        if missing - {"PMPN"}:
+            raise ValueError(f"Missing PIN families in {label}: {sorted(missing)}")
+        rows.append({
+            "quarter": label, "snapshot_date": day.isoformat(), "commit": ref,
+            "generated_at_utc": manifest["generated_at_utc"],
+            "categories": counts, "total": sum(counts.values()),
+        })
+    return {
+        "title": "Policy implementation notices by family",
+        "snapshot_date": quarters[-1][1].isoformat(),
+        "category_order": [key for key in PIN_COLORS if any(key in r["categories"] for r in rows)],
+        "snapshots": rows,
+    }
 
 
 def fiscal_quarter(day: date) -> tuple[str, date, date]:
@@ -140,20 +159,14 @@ def fiscal_quarter(day: date) -> tuple[str, date, date]:
 
 
 def quarter_sequence(target_label: str, target_snapshot: date):
-    quarters = [
-        ("2025-26Q4", date(2026, 3, 31)),
-        ("2026-27Q1", date(2026, 6, 30)),
-        ("2026-27Q2", date(2026, 9, 30)),
-        ("2026-27Q3", date(2026, 12, 31)),
-        ("2026-27Q4", date(2027, 3, 31)),
-    ]
-    out = []
-    for label, end in quarters:
-        if label == target_label:
-            out.append((label, target_snapshot))
-            break
-        out.append((label, end))
-    return out
+    label, end = START_QUARTER
+    quarters = []
+    while end < target_snapshot:
+        quarters.append((label, end))
+        label, _, end = fiscal_quarter(end + timedelta(days=1))
+    if label != target_label:
+        raise ValueError(f"{target_snapshot} is outside {target_label}")
+    return quarters + [(label, target_snapshot)]
 
 
 def snapshot_counts(snapshot: date, *, working_tree: bool = False):
@@ -246,7 +259,15 @@ def load_logo_data_uri(path: str = "assets/tbs-policy-hawk-logo-100px-transparen
     return f"data:image/png;base64,{encoded}"
 
 
-def render_svg(payload: dict) -> str:
+def render_svg(payload: dict, *, pins: bool = False) -> str:
+    colors = PIN_COLORS if pins else COLORS
+    unit = "notices" if pins else "instruments"
+    subtitle = (
+        f"Listed notices by source family · snapshot {payload['snapshot_date']} · history from 2026-27Q1"
+        if pins else
+        f"Unique active instruments in force · snapshot {payload['snapshot_date']} · canonical Policy Hawk instrument universe"
+    )
+    source = PIN_MANIFEST if pins else "data/items.csv · data/tbs_policy_hierarchy_full.csv"
     W, H = 1500, 720
     left_x, left_y, left_w, left_h = 45, 155, 655, 500
     right_x, right_y, right_w, right_h = 725, 155, 730, 500
@@ -261,9 +282,9 @@ def render_svg(payload: dict) -> str:
         '<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#15264A}.title{font-size:34px;font-weight:760}.sub{font-size:14px;fill:#4B5563}.h{font-size:18px;font-weight:720}.label{font-size:14px;font-weight:650}.small{font-size:12px;fill:#4B5563}.num{font-size:13px;font-weight:750}.axis{font-size:11px;fill:#667085}</style>',
         '<rect width="100%" height="100%" fill="#F8F9FB"/>',
         f'<rect x="15" y="15" width="{W-30}" height="{H-30}" rx="18" fill="white" stroke="#DCE3EA"/>',
-        '<text x="45" y="62" class="title">Policy suite instrument composition</text>',
-        f'<text x="45" y="91" class="sub">Unique active instruments in force · snapshot {esc(payload["snapshot_date"])} · canonical Policy Hawk instrument universe</text>',
-        f'<text x="45" y="124" class="sub">Current total: {current["total"]} instruments</text>',
+        f'<text x="45" y="62" class="title">{esc(payload["title"])}</text>',
+        f'<text x="45" y="91" class="sub">{esc(subtitle)}</text>',
+        f'<text x="45" y="124" class="sub">Current total: {current["total"]} {unit}</text>',
     ]
 
     if logo_uri:
@@ -276,18 +297,24 @@ def render_svg(payload: dict) -> str:
         f'<text x="{right_x+22}" y="{right_y+34}" class="h">Composition over time</text>',
     ]
 
+    if pins:
+        out.append(f'<text x="{left_x+30}" y="{left_y+65}" class="small">Family</text>')
+        out.append(f'<text x="{left_x+120}" y="{left_y+65}" class="small">Share</text>')
     bar_x = left_x + 200
     bar_w = left_w - 275
     y = left_y + 92
     for cat in cats:
         val = current["categories"].get(cat, 0)
+        if pins:
+            share = pct(val, current["total"])
+            out.append(f'<text x="{left_x+120}" y="{y+16}" class="label">{share}</text>')
         width = bar_w * val / max_count
         out += [
             f'<text x="{left_x+30}" y="{y+16}" class="label">{esc(cat)}</text>',
-            f'<rect x="{bar_x}" y="{y}" width="{width:.1f}" height="28" rx="4" fill="{COLORS[cat]}"/>',
+            f'<rect x="{bar_x}" y="{y}" width="{width:.1f}" height="28" rx="4" fill="{colors[cat]}"/>',
             f'<text x="{bar_x+width+12:.1f}" y="{y+19}" class="num">{val}</text>',
         ]
-        y += 62
+        y += 54 if pins else 62
 
     chart_x0 = right_x + 85
     chart_y0 = right_y + 105
@@ -303,7 +330,7 @@ def render_svg(payload: dict) -> str:
 
     out.append(
         f'<text x="{chart_x0-52}" y="{chart_y0 + chart_h/2:.1f}" class="label" '
-        f'transform="rotate(-90 {chart_x0-52},{chart_y0 + chart_h/2:.1f})" text-anchor="middle">Number of instruments</text>'
+        f'transform="rotate(-90 {chart_x0-52},{chart_y0 + chart_h/2:.1f})" text-anchor="middle">Number of {unit}</text>'
     )
 
     snaps = payload["snapshots"]
@@ -316,7 +343,7 @@ def render_svg(payload: dict) -> str:
             val = row["categories"].get(cat, 0)
             h = chart_h * val / axis_max
             ybottom -= h
-            out.append(f'<rect x="{x:.1f}" y="{ybottom:.1f}" width="{bw:.1f}" height="{h:.1f}" fill="{COLORS[cat]}"/>')
+            out.append(f'<rect x="{x:.1f}" y="{ybottom:.1f}" width="{bw:.1f}" height="{h:.1f}" fill="{colors[cat]}"/>')
         out += [
             f'<text x="{x+bw/2:.1f}" y="{ybottom-10:.1f}" class="num" text-anchor="middle">{row["total"]}</text>',
             f'<text x="{x+bw/2:.1f}" y="{chart_y0+chart_h+25}" class="label" text-anchor="middle">{esc(row["quarter"])}</text>',
@@ -335,13 +362,13 @@ def render_svg(payload: dict) -> str:
     }
     for cat in cats:
         out += [
-            f'<rect x="{legend_x}" y="{legend_y-12}" width="12" height="12" rx="2" fill="{COLORS[cat]}"/>',
+            f'<rect x="{legend_x}" y="{legend_y-12}" width="12" height="12" rx="2" fill="{colors[cat]}"/>',
             f'<text x="{legend_x+18}" y="{legend_y}" class="small">{esc(cat)}</text>',
         ]
-        legend_x += legend_widths[cat]
+        legend_x += 98 if pins else legend_widths[cat]
 
     out += [
-        '<text x="45" y="690" class="small">Source: PatLittle/TBS-Policy-Hawk · data/items.csv · data/tbs_policy_hierarchy_full.csv · repository history</text>',
+        f'<text x="45" y="690" class="small">Source: PatLittle/TBS-Policy-Hawk · {source} · repository history</text>',
         '</svg>',
     ]
     return "\n".join(out) + "\n"
@@ -355,20 +382,43 @@ def signed_delta(value: int) -> str:
     return f"+{value}" if value > 0 else str(value)
 
 
-def section(payload: dict, image_path: str, notices: dict[str, int], notice_source: str) -> str:
+def pin_section(history: dict, image: Path) -> str:
+    rows = history["snapshots"]
+    if not rows:
+        return ""
+    latest = rows[-1]
+    labels = {key: name for name, key in PIN_FAMILIES}
+    lines = [
+        "## Policy implementation notices by family", "",
+        f"Policy Hawk tracks **{latest['total']} notices** as of **{latest['snapshot_date']}**. "
+        "These counts describe listings in each source collection and are excluded from the Policy Suite totals.",
+        "", f"![PIN distribution and quarterly history]({image.as_posix()})", "",
+        "| Notice family | " + " | ".join(row["quarter"] for row in rows) + " |",
+        "|---|" + "---:|" * len(rows),
+    ]
+    for key in history["category_order"]:
+        values = [str(row["categories"].get(key, "—")) for row in rows]
+        lines.append(f"| {labels[key]} ({key}) | " + " | ".join(values) + " |")
+    lines.append("| **Total** | " + " | ".join(f"**{row['total']}**" for row in rows) + " |")
+    links = []
+    for row in rows:
+        url = PIN_MANIFEST
+        if row["commit"]:
+            url = f"https://github.com/PatLittle/TBS-Policy-Hawk/blob/{row['commit']}/{PIN_MANIFEST}"
+        links.append(f"[{row['quarter']} ({row['generated_at_utc'][:10]})]({url})")
+    lines += ["", "Manifest capture dates (UTC) for the reporting periods shown above are " + ", ".join(links) + "."]
+    if any(len(row["categories"]) < len(history["category_order"]) for row in rows):
+        lines.append("A dash indicates that the manifest did not track that family.")
+    return "\n".join(lines)
+
+
+def section(payload: dict, image_path: str, notices: str) -> str:
     current = payload["snapshots"][-1]
     previous = payload["snapshots"][-2] if len(payload["snapshots"]) > 1 else None
     bits = ", ".join(
         f"**{cat} {current['categories'][cat]}**"
         for cat in payload["category_order"]
     )
-    notice_breakdown = "\n".join(
-        f"- {name} ({acronym}): **{notices[name]}**"
-        for name, acronym in PIN_FAMILIES
-        if name in notices
-    )
-    notice_total = sum(notices.values())
-
     alignment = current["alignment"]
     audience = current["audience"]
     structural = (
@@ -443,9 +493,7 @@ As of **{payload['snapshot_date']}**, the suite contains **{current['total']} in
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **{notice_total} notices** in its PIN source collections as of **{payload['snapshot_date']}** ({notice_source}):
-
-{notice_breakdown}
+{notices}
 
 {END_MARKER}
 """
@@ -499,12 +547,18 @@ def main() -> None:
         current = False
 
     payload = build_payload(quarter, snapshot, current=current)
+    history = pin_history(quarter_sequence(quarter, snapshot), current)
+    pin_image = output.with_name(f"{output.stem}_PIN.svg")
     output.parent.mkdir(parents=True, exist_ok=True)
     data_output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(render_svg(payload), encoding="utf-8")
     data_output.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    notices, notice_source = pin_counts(snapshot, current=current)
-    update_report(report, section(payload, output.as_posix(), notices, notice_source))
+    if history["snapshots"]:
+        pin_image.write_text(render_svg(history, pins=True), encoding="utf-8")
+        pin_data = data_output.with_name(f"{data_output.stem}_PIN.json")
+        pin_data.write_text(json.dumps(history, indent=2) + "\n", encoding="utf-8")
+        print(f"Wrote {pin_image} and {pin_data}")
+    update_report(report, section(payload, output.as_posix(), pin_section(history, pin_image)))
     print(f"Wrote {output}, {data_output}, and updated {report}")
 
 

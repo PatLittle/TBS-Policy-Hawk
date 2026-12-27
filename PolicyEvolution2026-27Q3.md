@@ -61,15 +61,25 @@ Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives o
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **515 notices** in its PIN source collections as of **2026-12-27** ([current PIN_sources.md](PIN_sources.md)):
+## Policy implementation notices by family
 
-- Policy on Service and Digital Announcements (PSDA): **18**
-- Contracting policy notices (CPN): **48**
-- Access to Information and Privacy Notices (ATIPN): **25**
-- Human Resources Information Notices (HRIN): **410**
-- Security Policy Implementation Notice (SPIN): **6**
-- Real Property Policy Notices (RPPN): **7**
-- Project Management Policy Notices (PMPN): **1**
+Policy Hawk tracks **515 notices** as of **2026-12-27**. These counts describe listings in each source collection and are excluded from the Policy Suite totals.
+
+![PIN distribution and quarterly history](screenshots/tbs_policy_hawk_category_history_2026-27Q3_PIN.svg)
+
+| Notice family | 2026-27Q1 | 2026-27Q2 | 2026-27Q3 |
+|---|---:|---:|---:|
+| Human Resources Information Notices (HRIN) | 412 | 412 | 410 |
+| Contracting policy notices (CPN) | 46 | 47 | 48 |
+| Access to Information and Privacy Notices (ATIPN) | 26 | 24 | 25 |
+| Policy on Service and Digital Announcements (PSDA) | 18 | 18 | 18 |
+| Real Property Policy Notices (RPPN) | 3 | 5 | 7 |
+| Security Policy Implementation Notice (SPIN) | 5 | 5 | 6 |
+| Project Management Policy Notices (PMPN) | — | — | 1 |
+| **Total** | **510** | **511** | **515** |
+
+Manifest capture dates (UTC) for the reporting periods shown above are [2026-27Q1 (2026-07-08)](https://github.com/PatLittle/TBS-Policy-Hawk/blob/1d21738ffaa18a4dc6c7693936bb328b6c7d8404/data/PINs/pin_sources_manifest.json), [2026-27Q2 (2026-09-25)](https://github.com/PatLittle/TBS-Policy-Hawk/blob/f0fca821e4224a62c304104b00c8d957d6be941b/data/PINs/pin_sources_manifest.json), [2026-27Q3 (2026-12-24)](https://github.com/PatLittle/TBS-Policy-Hawk/blob/4d13225a1a5ca4d87cb493d7c2d8db02129c984b/data/PINs/pin_sources_manifest.json).
+A dash indicates that the manifest did not track that family.
 
 <!-- policy-hawk:category-history:end -->
 

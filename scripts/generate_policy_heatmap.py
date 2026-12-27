@@ -30,7 +30,7 @@ INSTRUMENT_COLORS = {
     "Policy framework": "#bf3989",
     "Mandatory Procedure": "#d1242f",
     "Hierarchy": "#57606a",
-    "PIN": "#7a3e9d",
+    "PIN": "#e89517",
 }
 FALLBACK_INSTRUMENT_COLORS = (
     "#1f883d",
