@@ -1,0 +1,44 @@
+{
+  "title": "Policy implementation notices by family",
+  "snapshot_date": "2026-09-30",
+  "category_order": [
+    "HRIN",
+    "CPN",
+    "ATIPN",
+    "PSDA",
+    "RPPN",
+    "SPIN"
+  ],
+  "snapshots": [
+    {
+      "quarter": "2026-27Q1",
+      "snapshot_date": "2026-06-30",
+      "commit": "1d21738ffaa18a4dc6c7693936bb328b6c7d8404",
+      "generated_at_utc": "2026-07-08T03:46:55Z",
+      "categories": {
+        "PSDA": 18,
+        "CPN": 46,
+        "ATIPN": 26,
+        "HRIN": 412,
+        "SPIN": 5,
+        "RPPN": 3
+      },
+      "total": 510
+    },
+    {
+      "quarter": "2026-27Q2",
+      "snapshot_date": "2026-09-30",
+      "commit": "f0fca821e4224a62c304104b00c8d957d6be941b",
+      "generated_at_utc": "2026-09-25T02:33:25Z",
+      "categories": {
+        "PSDA": 18,
+        "CPN": 47,
+        "ATIPN": 24,
+        "HRIN": 412,
+        "SPIN": 5,
+        "RPPN": 5
+      },
+      "total": 511
+    }
+  ]
+}

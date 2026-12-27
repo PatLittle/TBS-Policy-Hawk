@@ -57,14 +57,23 @@ Of the **188** instruments, **111 (59.0%) are mandatory** Policies, Directives o
 
 The stacked bars show the category composition at each quarter-end snapshot available in Policy Hawk; the current quarter uses the latest available snapshot.
 
-Although these are not official instruments in the Policy Suite, Policy Hawk also tracks **511 notices** in its PIN source collections as of **2026-09-30** ([PIN_sources.md at f0fca821e4](https://github.com/PatLittle/TBS-Policy-Hawk/blob/f0fca821e4224a62c304104b00c8d957d6be941b/PIN_sources.md)):
+## Policy implementation notices by family
 
-- Policy on Service and Digital Announcements (PSDA): **18**
-- Contracting policy notices (CPN): **47**
-- Access to Information and Privacy Notices (ATIPN): **24**
-- Human Resources Information Notices (HRIN): **412**
-- Security Policy Implementation Notice (SPIN): **5**
-- Real Property Policy Notices (RPPN): **5**
+Policy Hawk tracks **511 notices** as of **2026-09-30**. These counts describe listings in each source collection and are excluded from the Policy Suite totals.
+
+![PIN distribution and quarterly history](screenshots/tbs_policy_hawk_category_history_2026-27Q2_PIN.svg)
+
+| Notice family | 2026-27Q1 | 2026-27Q2 |
+|---|---:|---:|
+| Human Resources Information Notices (HRIN) | 412 | 412 |
+| Contracting policy notices (CPN) | 46 | 47 |
+| Access to Information and Privacy Notices (ATIPN) | 26 | 24 |
+| Policy on Service and Digital Announcements (PSDA) | 18 | 18 |
+| Real Property Policy Notices (RPPN) | 3 | 5 |
+| Security Policy Implementation Notice (SPIN) | 5 | 5 |
+| **Total** | **510** | **511** |
+
+Manifest capture dates (UTC) for the reporting periods shown above are [2026-27Q1 (2026-07-08)](https://github.com/PatLittle/TBS-Policy-Hawk/blob/1d21738ffaa18a4dc6c7693936bb328b6c7d8404/data/PINs/pin_sources_manifest.json), [2026-27Q2 (2026-09-25)](https://github.com/PatLittle/TBS-Policy-Hawk/blob/f0fca821e4224a62c304104b00c8d957d6be941b/data/PINs/pin_sources_manifest.json).
 
 <!-- policy-hawk:category-history:end -->
 
