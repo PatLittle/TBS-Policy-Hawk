@@ -20,16 +20,24 @@ Replaces the 2024 Cabinet Directive on Regulatory and Permitting Efficiency for 
 
 ## [Cabinet Directive on Regulation (CDR)](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html)
 
-- Status: In Force
+- Status: Superseded
 - Date Published: 2018-06-28
 - Date of effect: 2018-09-01
 - Date last modified: 2026-12-23
 
-Sets expectations for developing, managing, and reviewing federal regulations. Section 9.0 establishes the effective date. The source announces replacement by the Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction on **2026-12-31**; this is a future replacement, so CDR remains In Force as of 2026-10-22.
+Sets expectations for developing, managing, and reviewing federal regulations. Section 9.0 establishes the effective date.
 
-Replacement reported: [Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html). Source assessment: announced.
+Superseded on 2026-12-31 by [Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html).
 
 - Archive: CD_Regulation20180628
+
+### Subordinate policies
+
+- [Policy on Regulatory Development](data/CabinetDirectives/CD_Regulation20180628/policy-regulatory-development/captures/20270101/current.md)
+- [Policy on Limiting Regulatory Burden on Business](data/CabinetDirectives/CD_Regulation20180628/policy-limiting-regulatory-burden-business/captures/20270101/current.md)
+- [Policy on Regulatory Transparency and Accountability](data/CabinetDirectives/CD_Regulation20180628/policy-regulatory-transparency-accountability/captures/20270101/current.md)
+- [Policy on Cost-Benefit Analysis](data/CabinetDirectives/CD_Regulation20180628/policy-cost-benefit-analysis/captures/20270101/current.md)
+- [Policy on Regulatory Sandboxes](data/CabinetDirectives/CD_Regulation20180628/policy-regulatory-sandboxes/captures/20270101/current.md)
 
 
 ## [Cabinet Directive on Strategic Environmental and Economic Assessment (SEEA)](https://www.canada.ca/en/services/environment/conservation/sustainability/strategic-environmental-economic-assessment/cabinet-directive.html)
@@ -70,14 +78,24 @@ Sets a coordinated response to threats to federal general elections. Its inciden
 
 ## [Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/red-tape-reduction-office/regulatory-reform-reduce-red-tape/cabinet-directive-regulatory-competitiveness-red-tape-reduction.html)
 
-- Status: Announced
+- Status: In Force
 - Date Published: 2026-10-21
 - Date of effect: 2026-12-31
 - Date last modified: 2026-12-23
 
-Replacement reported for: [Cabinet Directive on Regulation (CDR)](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html). Source assessment: announced.
+Effective 2026-12-31, this directive replaced [Cabinet Directive on Regulation (CDR)](https://www.canada.ca/en/government/system/laws/developing-improving-federal-regulations/requirements-developing-managing-reviewing-regulations/cabinet-directive-regulation.html).
 
 - Archive: CD_RegCompRedTape20261021
 
 
 [Strategic deep dive: Regulatory Competitiveness and Red Tape Reduction](data/CabinetDirectives/CD_RegCompRedTape20261021/DeepDive.md) — published 2026-10-21; takes effect 2026-12-31.
+
+### Subordinate policies
+
+The [GC Wiki](https://wiki.gccollab.ca/Cabinet_Directive_on_Regulation_%28CDR%29) lists four interim policies dated November 30, 2026, and confirms that the 2025 sandboxes policy continues to apply. See the [archived landing page](data/CabinetDirectives/CD_RegCompRedTape20261021/GC-Wiki-interim-policies.webp).
+
+- [Policy on Regulatory Development](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-regulatory-development/captures/20270101/Policy_on_Regulatory_Development-EN.md) ([Word](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-regulatory-development/captures/20270101/Policy_on_Regulatory_Development-EN.docx))
+- [Policy on Limiting Regulatory Burden on Business](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-limiting-regulatory-burden-business/captures/20270101/Policy_on_Limiting_Regulatory_Burden_on_Business-EN.md) ([Word](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-limiting-regulatory-burden-business/captures/20270101/Policy_on_Limiting_Regulatory_Burden_on_Business-EN.docx))
+- [Policy on Regulatory Transparency and Reporting](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-regulatory-transparency-reporting/captures/20270101/Policy_on_Regulatory_Transparency_and_Reporting-EN.md) ([Word](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-regulatory-transparency-reporting/captures/20270101/Policy_on_Regulatory_Transparency_and_Reporting-EN.docx))
+- [Policy on Cost-Benefit Analysis](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-cost-benefit-analysis/captures/20270101/Policy_on_Cost-Benefit_Analysis-EN.md) ([Word](data/CabinetDirectives/CD_RegCompRedTape20261021/policy-cost-benefit-analysis/captures/20270101/Policy_on_Cost-Benefit_Analysis-EN.docx))
+- [Policy on Regulatory Sandboxes](data/CabinetDirectives/CD_Regulation20180628/policy-regulatory-sandboxes/captures/20270101/current.md) (2025, continues to apply)
